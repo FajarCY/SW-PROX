@@ -1,0 +1,9 @@
+{
+    "key.category.boatstopwatch.main": "Boat Stopwatch",
+    "key.boatstopwatch.open_hub": "Open Stopwatch Hub",
+    "key.boatstopwatch.toggle": "Start / Pause Race",
+    "key.boatstopwatch.lap": "Record Finish",
+    "key.boatstopwatch.reset": "Reset Race",
+    "key.boatstopwatch.countdown": "Start Countdown",
+    "key.boatstopwatch.toggle_hud": "Show / Hide HUD"
+}

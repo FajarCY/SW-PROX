@@ -1,0 +1,27 @@
+{
+    "schemaVersion": 1,
+    "id": "boatstopwatch",
+    "version": "${version}",
+    "name": "Boat Stopwatch",
+    "description": "Stopwatch lomba speed boat by LimitCY Studio: urutan finish, nama pemain, DNF, sync multi-panitia Firebase, dan kirim hasil ke Discord.",
+    "authors": [
+        "LimitCY Studio"
+    ],
+    "contact": {
+        "sources": "https://github.com/FajarCY/boat-stopwatch"
+    },
+    "license": "MIT",
+    "icon": "assets/boatstopwatch/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "id.fajar.boatstopwatch.BoatStopwatchClient"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.18.0",
+        "minecraft": "~1.21.11",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
